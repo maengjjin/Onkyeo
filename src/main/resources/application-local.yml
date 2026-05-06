@@ -1,0 +1,30 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/onkyeo
+    username: onkyeo
+    password: onkyeo
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ""
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+jwt:
+  secret: dGhpcyBpcyBhIHZlcnkgbG9uZyBzZWNyZXQga2V5IGZvciBqd3QgdG9rZW4gbG9jYWwgdGVzdGluZw==
+  access-token-expiry: 1800000
+  refresh-token-expiry: 604800000
+
+logging:
+  level:
+    com.onkyeo: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE
